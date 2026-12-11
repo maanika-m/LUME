@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# SwiftPM
+.build/
+.swiftpm/
+Packages/
+
+# Secrets & local config
+*.xcconfig.local
+Secrets.xcconfig
+.env
+.env.*
+
+# Private AI-assistant instructions, docs and config (local only, never pushed)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.mcp.json
+docs/
